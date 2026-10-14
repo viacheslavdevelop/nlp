@@ -1,2 +1,7 @@
 pandas
 scikit-learn
+pymorphy3
+nltk
+numpy
+tqdm
+gensim
