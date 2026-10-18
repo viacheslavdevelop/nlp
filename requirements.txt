@@ -6,3 +6,7 @@ numpy
 tqdm
 gensim
 razdel
+aiohttp
+bs4
+beautifulsoup4
+pyarrow
