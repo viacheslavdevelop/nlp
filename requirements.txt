@@ -10,3 +10,4 @@ aiohttp
 bs4
 beautifulsoup4
 pyarrow
+matplotlib
